@@ -1,0 +1,3 @@
+You may have been caught off guard while editing and had some random chat messages muss up your view. It didn't actually edit your HTML page but you need to reset your editor view.
+
+`CTRL+L` will reset your view
