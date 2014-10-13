@@ -1,0 +1,13 @@
+
+
+Type: `nano` index.html to open your index.html file and begin editing
+
+Edit your file, willy nilly
+
+When done editing, use `CTRL+X` to close the file
+
+You'll be asked if you want to save; say y and [return] to return to the command line
+
+Refresh your tilde page in your browser to see your new website
+
+Note: If at any time you feel you made a mistake in editing, you can exit and n to not save.
