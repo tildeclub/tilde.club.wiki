@@ -1,4 +1,4 @@
-Your shiny, new tilde.club account comes with an email account you can use only between tilde.club members. Pine is a command-line email application to use it.
+Your shiny, new tilde.club account comes with an email account you can use only between tilde.club members. `pine`  is a command-line email application to use it.
 
 I won't get into detail on using Pine because once you are in it, it surprisingly makes sense.
 
