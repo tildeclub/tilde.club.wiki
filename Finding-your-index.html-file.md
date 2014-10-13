@@ -4,10 +4,10 @@ There are some basic command line commands you'll want to Google and learn, but 
 
 `cd` = change directories
 
-`nano` = a command line text editor
+`vim`, `emacs`, `nano` = a text editor
 
 Type: `ls` to see where you are; you should see a directory called "public_html"
 
-Type: `cd` public_html to browse into that folder
+Type: `cd public_html` to browse into that folder
 
 Type: `ls` to see where you are; you should see your index.html file
