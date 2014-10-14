@@ -1,6 +1,6 @@
 Please follow these suggested guidelines when translating Tilde doc's: 
 
-This will sound like gobbledygook if you don't know [[git]], but I'm putting it
+This will sound like gobbledygook if you don't know `[[git]]`, but I'm putting it
 here as a placeholder.
 
 I would suggest linking translations to the specific github commit that
