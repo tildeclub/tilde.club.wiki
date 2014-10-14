@@ -1,4 +1,4 @@
-### Basic Security the tilde.club way
+### Basic Security the Tilde way
 
 > "Unix is public by default. This means that other people who use the server can see your files. You can change that on a file-by-file basis. You can also change the default behavior for you. It is totally okay to keep your stuff private. Let us show you how." 
 
