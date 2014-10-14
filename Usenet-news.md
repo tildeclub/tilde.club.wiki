@@ -1,5 +1,8 @@
-We're working on it. You'll need a news server to read news, and it's not up yet.
+We're working on it. You'll need a news server to read news, and it's up; 
+it's `news.tilde.club`.
 
 `slrn` is a newsreader; see http://slrn.sourceforge.net/ for details.
 
 `pine` can read news; this [http://www.chebucto.ns.ca/Help/News/PineNews.html](tutorial) might help.
+
+`gnus` in `emacs` can read news, but you better know [emacs] first before you start.
