@@ -5,4 +5,4 @@ it's `news.tilde.club`.
 
 `pine` can read news; this [http://www.chebucto.ns.ca/Help/News/PineNews.html](tutorial) might help.
 
-`gnus` in `emacs` can read news, but you better know [emacs] first before you start.
+`gnus` in `emacs` can read news, but you better know [[emacs]] first before you start.
