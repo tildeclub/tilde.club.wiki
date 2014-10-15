@@ -3,3 +3,6 @@ You may have been caught off guard while editing and had some random chat messag
 `CTRL+L` will reset your view
 
 `mesg n` at the command prompt will turn off chat messages in that window.
+
+If you don't ever want to see wall messages on your screen, put `mesg n`
+into your startup file (details of how to do that needed here).
