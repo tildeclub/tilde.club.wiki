@@ -6,3 +6,5 @@ it's `news.tilde.club`.
 `pine` can read news; this [http://www.chebucto.ns.ca/Help/News/PineNews.html](tutorial) might help.
 
 `gnus` in `emacs` can read news, but you better know [[emacs]] first before you start.
+
+`lynx` reads news, a la `lynx news://news.tilde.club/tilde.general`. It can even post news, but you have to design your own headers.
