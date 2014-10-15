@@ -2,4 +2,4 @@
 
 It's pretty handy. [[tmux]] does a similar set of things.
 
-tutorials exist for screen, (but I don't know where they are yet).
+a nice [screen tutorial](http://tilde.club/~jonathan/screen/) from ~jonathan will walk you through it.
