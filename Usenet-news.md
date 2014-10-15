@@ -3,7 +3,9 @@ it's `news.tilde.club`.
 
 [[slrn]] is a newsreader; see http://slrn.sourceforge.net/ for details.
 
-[[pine]] can read news; this [http://www.chebucto.ns.ca/Help/News/PineNews.html](tutorial) might help.
+[[pine]] can read news; this
+[http://www.chebucto.ns.ca/Help/News/PineNews.html](tutorial) might help.
+You can also read the [FAQ from U Washington](http://www.washington.edu/pine/faq/news.html).
 
 `M-x gnus` in [[emacs]] can read news, but you better know [[emacs]] first before you start.
 
