@@ -4,7 +4,7 @@ Some clients:
 
 ## irssi
 
-`/join #tildechat` to get to the general channel.
+`/join #tildeclub` to get to the general channel.
 
 ## your favorite desktop IRC client
 
