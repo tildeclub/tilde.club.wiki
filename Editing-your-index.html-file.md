@@ -1,6 +1,7 @@
 
-
 Type: `nano` index.html to open your index.html file and begin editing
+
+![screenshot of the nano editor](http://tilde.club/~annika/static/nano.png)
 
 Edit your file, willy nilly
 
